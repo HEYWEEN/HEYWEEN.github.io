@@ -1,6 +1,8 @@
 - id: covebench
   title: "CoVEBench: Can Video Editing Models Handle Complex Instructions?"
   url: https://arxiv.org/abs/2606.08415
+  project_url: https://nju-link.github.io/CoVEBench/
+  code_url: https://github.com/NJU-LINK/CoVEBench
   venue: arXiv 2026
   role: Co-first author
   equal_contribution: true
@@ -15,7 +17,15 @@
     - { name: Jialu Chen }
     - { name: Zekun Moore Wang }
     - { name: Jiaheng Liu }
-  summary: A benchmark for compositional video editing that evaluates instruction compliance, video quality, and fidelity to unedited content.
+  highlights:
+    - lead: Compositional video editing.
+      text: 626 multi-point instructions and 9,990 diagnostic checks evaluate complex edits alongside source preservation.
+    - lead: A measurable gap.
+      text: Across 10 models, the best union accuracy is 56.89%, highlighting the difficulty of combining accurate edits with visual realism.
+  summary_sources:
+    - https://arxiv.org/html/2606.08415v2#S1
+    - https://arxiv.org/html/2606.08415v2#S4.SS1
+    - https://arxiv.org/html/2606.08415v2#A6.SS1
   image: /assets/img/publications/covebench.png
   image_width: 1148
   image_height: 624
@@ -27,7 +37,10 @@
   short_title: ViDiC
   title: "ViDiC: Video Difference Captioning"
   url: https://neurips.cc/virtual/2026/loc/sydney/poster/139291
-  venue: NeurIPS 2026
+  project_url: https://vidic-1k.github.io/
+  code_url: https://github.com/NJU-LINK/ViDiC-1K
+  venue: NeurIPS 2026 (Evaluations & Datasets Track)
+  venue_track_source: Author-confirmed on 2026-11-02
   role: Co-author
   equal_contribution: true
   equal_contribution_source: https://arxiv.org/pdf/2512.03405v1
@@ -42,7 +55,14 @@
     - { name: Jiakai Wang }
     - { name: Yuanxing Zhang }
     - { name: Jiaheng Liu }
-  summary: A benchmark for fine-grained video comparison, using paired similarity and difference checklists to evaluate how multimodal models understand changes in subjects, motion, camera work, and more.
+  highlights:
+    - lead: Video difference captioning.
+      text: Introduces a 1,000-pair benchmark with 3,720 comparative checks across seven semantic dimensions.
+    - lead: Dual-checklist evaluation.
+      text: Separates missed differences from hallucinated changes, revealing weaknesses in temporal reasoning, camera work, and playback understanding.
+  summary_sources:
+    - https://arxiv.org/html/2512.03405v3
+    - https://vidic-1k.github.io/
   image: /assets/img/publications/vidic.png
   image_width: 1219
   image_height: 689
@@ -54,6 +74,8 @@
   short_title: IF-VidCap
   title: "IF-VidCap: Can Video Caption Models Follow Instructions?"
   url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/27befed4547edcb4bdeacef9472cadee-Abstract-Conference.html
+  project_url: https://if-vidcap.github.io/
+  code_url: https://github.com/NJU-LINK/IF-VidCap
   venue: ICLR 2026
   role: Co-author
   equal_contribution: true
@@ -82,7 +104,14 @@
     - { name: Qianqian Xie }
     - { name: Zhaoxiang Zhang }
     - { name: Jiaheng Liu }
-  summary: A 1,400-example benchmark for instruction-following video captioning that evaluates both format compliance and content accuracy under user-specified constraints.
+  highlights:
+    - lead: Controllable video captioning.
+      text: 1,400 samples combine compositional instructions with rule-based and QA checks for format and content.
+    - lead: Beyond descriptive richness.
+      text: Evaluation of 26 models shows that dense-captioning specialists lag behind general-purpose models on complex instructions.
+  summary_sources:
+    - https://proceedings.iclr.cc/paper_files/paper/2026/hash/27befed4547edcb4bdeacef9472cadee-Abstract-Conference.html
+    - https://arxiv.org/html/2510.18726v1
   image: /assets/img/publications/if-vidcap.png
   image_width: 2790
   image_height: 1512

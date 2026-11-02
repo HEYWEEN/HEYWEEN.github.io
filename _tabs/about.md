@@ -3,26 +3,38 @@ layout: about
 title: 关于
 icon: fas fa-info-circle
 order: 2
+profile:
+  name: 何翌闻
+  english_name: Yiwen He
+  role: Undergraduate in Software Engineering
+  institution: Nanjing University
+  email: yiwenhe@smail.nju.edu.cn
+  github: https://github.com/HEYWEEN
+  scholar: https://scholar.google.com/citations?user=nbqayJ8AAAAJ&hl=en
 ---
 
-Hi there! I'm Yiwen He, an undergraduate student in Software Engineering at Nanjing University's Software Institute, enrolled in 2024.
+## Biography
 
-## 🎓 Education:
-- 2024/09 - Present: B.E. in Software Engineering, Software Institute, Nanjing University, China
+Hi! I'm **Yiwen He (何翌闻)**, an undergraduate student in Software Engineering at **Nanjing University's Software Institute**, enrolled in 2024.
 
-## 🌐 Online Presence:
+## Education
 
-* [GitHub](https://github.com/HEYWEEN)
-  
+<div class="about-education" lang="en">
+  <img class="education-emblem" src="{{ "/assets/img/nju-emblem.jpg" | relative_url }}" alt="Nanjing University emblem" width="1723" height="2160">
+  <div>
+    <h3>Nanjing University</h3>
+    <p>Software Institute, China</p>
+    <p class="education-degree">B.E. in Software Engineering</p>
+  </div>
+  <p class="education-date">Sep. 2024 – Present</p>
+</div>
 
-## 📧 Contact Information:
-
-* Email: [yiwenhe@smail.nju.edu.cn](mailto:yiwenhe@smail.nju.edu.cn)
-
-## 🚀 Publications:
+## Publications
 
 {% include blog/publications.html %}
 
+## Honors
 
-
-⭐️ From [@HEYWEEN](https://github.com/HEYWEEN) 
+<ul class="about-honors" lang="en">
+  <li><span class="honor-year">2026</span><div><strong>National Scholarship</strong>, Ministry of Education of China</div></li>
+</ul>

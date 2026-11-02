@@ -1,4 +1,20 @@
 ---
 layout: default
 ---
-<div class="page-shell"><section class="about-header"><img src="{{ site.blog.avatar | relative_url }}" alt="何翌闻的头像" width="2048" height="2048"><div><h1>何翌闻</h1><p class="english-name">Yiwen He / HEYWEEN</p></div></section><div class="about-body page-content">{{ content }}</div></div>
+<div class="page-shell about-layout">
+  <aside class="about-sidebar" aria-labelledby="profile-name">
+    <img class="about-avatar" src="{{ site.blog.avatar | relative_url }}" alt="{{ page.profile.name | escape }}的头像" width="2048" height="2048">
+    <div class="about-identity">
+      <h1 id="profile-name">{{ page.profile.name }}</h1>
+      <p class="english-name" lang="en">{{ page.profile.english_name }} / HEYWEEN</p>
+      <p class="profile-role" lang="en">{{ page.profile.role }}</p>
+      <p class="profile-institution" lang="en">{{ page.profile.institution }}</p>
+    </div>
+    <ul class="about-links" aria-label="联系方式">
+      <li><a href="mailto:{{ page.profile.email }}"><img src="{{ '/assets/img/icons/envelope.svg' | relative_url }}" alt="" width="16" height="16"><span>{{ page.profile.email }}</span></a></li>
+      <li><a href="{{ page.profile.github }}"><img src="{{ '/assets/img/icons/github.svg' | relative_url }}" alt="" width="16" height="16"><span>GitHub</span></a></li>
+      {% if page.profile.scholar %}<li><a href="{{ page.profile.scholar }}"><img src="{{ '/assets/img/icons/google-scholar.svg' | relative_url }}" alt="" width="16" height="16"><span>Google Scholar</span></a></li>{% endif %}
+    </ul>
+  </aside>
+  <div class="about-content" lang="en">{{ content }}</div>
+</div>
