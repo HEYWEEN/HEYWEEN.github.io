@@ -20,9 +20,11 @@
 
 ## 研究合作条目
 
-`_data/collaborations.yml` 保存合作单位、起止月份、合作者、研究方向、主页和标识，`_includes/blog/collaborations.html` 渲染在 Education 之后。三段日期与个人合作关系来自用户提供的信息，栏目使用 Research Collaborations，不附加未经确认的实习职位或成果。DevOps+ Research Laboratory 是南京大学软件研发效能实验室的官方英文名称；LINK 学院名称使用 School of Intelligence Science and Technology。顾怿洋（Yiyang Gu）的机构标为 Zhongguancun Academy，罗霄（Xiao Luo）的机构标为 UW–Madison；页面分别标清，不将两人的隶属混写。
+`_data/collaborations.yml` 保存合作单位、起止月份、合作者、研究方向、主页和标识，`_includes/blog/collaborations.html` 渲染在 Education 之后。四段日期与个人合作关系来自用户提供的信息，栏目使用 Research Collaborations，不附加未经确认的实习职位或成果。DevOps+ Research Laboratory 是南京大学软件研发效能实验室的官方英文名称；LINK 学院名称使用 School of Intelligence Science and Technology。顾怿洋（Yiyang Gu）的机构标为 Zhongguancun Academy，罗霄（Xiao Luo）的机构标为 UW–Madison；页面分别标清，不将两人的隶属混写。
 
-安全合作方向表述为 adversarial robustness and security of multimodal large language models，描述研究主题，不宣称具体攻击方法或评测成果。DevOps+ 横向字标来自实验室官网，LINK 标识来自导师官方主页，UW 盾徽取自 UW 统计系官网原始 SVG，中关村学院字标取自学院英文官网；来源与原始尺寸记录在 `assets/credits/collaborations.json`，本地文件随站点发布并保留原比例。LINK 入口使用用户指定的官网 `https://www.nju-link.com/`。
+DevOps+ 合作方向具体描述 Kubernetes 开源社区长线程软件开发讨论中的情绪分析。LAMDA 使用官方名称 LAMDA Group，所属 School of Artificial Intelligence；合作者为 Tian-Shuo Liu（Ph.D. student，依据实验室当前成员列表）与 Yang Yu。项目按用户要求直接以英文说明为用于药动学与药效学（PK/PD）推演的虚拟人体大模型；进入 China International College Students’ Innovation Competition 国赛阶段的进展由用户提供，不写为获奖结果。数据中的可选 `people.role` 与 `progress` 字段分别展示合作者身份与项目进展。
+
+安全合作方向表述为 adversarial robustness and security of multimodal large language models，描述研究主题，不宣称具体攻击方法或评测成果。DevOps+ 与 LAMDA 横向字标来自各自实验室官网，LINK 标识来自导师官方主页，UW 盾徽取自 UW 统计系官网原始 SVG，中关村学院字标取自学院英文官网；来源与原始尺寸记录在 `assets/credits/collaborations.json`，本地文件随站点发布并保留原比例。LINK 入口使用用户指定的官网 `https://www.nju-link.com/`。
 
 ## 论文条目
 

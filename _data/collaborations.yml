@@ -8,7 +8,7 @@
   people:
     - name: Hongyu Kuang
       url: https://software.nju.edu.cn/khy/index.html
-  topic: Sentiment analysis in software engineering.
+  topic: Sentiment analysis of long software development discussion threads in the Kubernetes open-source community.
   marks_alignment: center
   marks:
     - image: /assets/img/collaborations/devopsplus.png
@@ -70,3 +70,32 @@
     - https://www.bza.edu.cn/teacher/j9n3khin72s1jan0vp9gbehuyivdvcxr
     - https://stat.wisc.edu/staff/luo-xiao/
     - https://luoxiao12.github.io/index.html
+
+- id: lamda
+  period: Feb. 2026 – Oct. 2026
+  organizations:
+    - name: LAMDA Group
+      url: https://www.lamda.nju.edu.cn/
+  affiliation: School of Artificial Intelligence, Nanjing University
+  people:
+    - name: Tian-Shuo Liu
+      url: https://www.lamda.nju.edu.cn/liuts/
+      role: Ph.D. student
+    - name: Yang Yu
+      url: https://www.lamda.nju.edu.cn/yuy/
+  topic: A large-scale virtual human model for pharmacokinetic and pharmacodynamic (PK/PD) simulation.
+  # National-stage progress is author-reported; this is not an award claim.
+  progress: The project advanced to the national stage of the China International College Students’ Innovation Competition.
+  marks_alignment: center
+  marks:
+    - image: /assets/img/collaborations/lamda.png
+      alt: LAMDA Group logo
+      width: 1800
+      height: 771
+      variant: wordmark
+  sources:
+    - https://www.lamda.nju.edu.cn/MainPage.ashx
+    - https://lamda-rl.nju.edu.cn/people.html
+    - https://www.lamda.nju.edu.cn/liuts/
+    - https://www.lamda.nju.edu.cn/yuy/
+    - https://tiaozhanbei2025.nju.edu.cn/27/3c/c60897a730940/page.psp

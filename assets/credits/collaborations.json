@@ -31,6 +31,15 @@
       "source_element": ".uw-crest-logo svg",
       "viewBox": "0 0 55.5 87.28",
       "modifications": "Official inline SVG extracted without changing shapes or colors."
+    },
+    {
+      "path": "/assets/img/collaborations/lamda.png",
+      "source_page": "https://www.lamda.nju.edu.cn/MainPage.ashx",
+      "source_element": "Homepage header logo image",
+      "source_asset": "https://www.lamda.nju.edu.cn/images/pub/lamda.png",
+      "width": 1800,
+      "height": 771,
+      "modifications": "None; original PNG preserved."
     }
   ],
   "purpose": "Identify the research collaborators and institutions named in the author-provided experience."
