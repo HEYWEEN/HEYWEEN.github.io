@@ -22,7 +22,7 @@ I'm currently interested in **Multimodal Intelligence, World Models, and Agentic
 ## Education
 
 <div class="about-education" lang="en">
-  <img class="education-emblem" src="{{ "/assets/img/nju-emblem.jpg" | relative_url }}" alt="Nanjing University emblem" width="1723" height="2160">
+  <img class="education-emblem" src="{{ "/assets/img/nju-emblem-transparent.svg" | relative_url }}" alt="Nanjing University emblem" width="569" height="713">
   <div>
     <h3>Nanjing University</h3>
     <p>Software Institute, China</p>

@@ -1,9 +1,13 @@
 {
-  "asset": "/assets/img/nju-emblem.jpg",
-  "source_page": "https://ndbgs.nju.edu.cn/zlxz/bsbz/20231012/i251602.html",
-  "source_archive": "https://ndbgs.nju.edu.cn/DFS//file/2022/03/17/20220317171655668wlq22b.rar",
-  "archive_entry": "南京大学视觉形象规范化标准(jpeg格式文件)/01校标.jpg",
-  "modifications": "None; original JPEG preserved.",
+  "asset": "/assets/img/nju-emblem-transparent.svg",
+  "source_page": "https://www.nju.edu.cn/",
+  "modifications": "Retained the 26 original crest paths and removed 11 separate calligraphic-name paths below the crest. Path data and fill rules are unchanged. Cropped viewBox to the crest and recolored the monochrome fill to #6e0f6d, matching the previous official JPEG. Background and internal negative space remain transparent.",
   "owner": "Nanjing University",
-  "purpose": "Identify the university in the Education section."
+  "purpose": "Identify the university in the Education section.",
+  "previous_asset": "/assets/img/nju-emblem.jpg",
+  "source_asset": "https://www.nju.edu.cn/images/footer_logo.svg",
+  "source_archive_previous": "https://ndbgs.nju.edu.cn/DFS//file/2022/03/17/20220317171655668wlq22b.rar",
+  "archive_entry_previous": "南京大学视觉形象规范化标准(jpeg格式文件)/01校标.jpg",
+  "viewBox": "126.7731 0 568.7327 712.91",
+  "path_count": 26
 }

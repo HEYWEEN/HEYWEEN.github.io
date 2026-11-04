@@ -28,7 +28,7 @@
 
 `_data/publications.yml` 统一保存三篇论文的正式标题、完整作者顺序、会议/预印本信息、简介和来源；首页不再显示论文短链接。关于页通过 `_includes/blog/publications.html` 渲染，桌面左图右文，手机上下排列，自己的名字加粗并加下划线，共同一作按论文原文保留星号，不再显示 Equal contribution 解释文字。简介以两条贡献/发现突出论文创新与真实实验结果，核实后的 Paper、Project、GitHub 链接统一存入数据文件。ViDiC 使用会议官方作者顺序，用户已确认接收赛道为 `NeurIPS 2026 (Evaluations & Datasets Track)`；CoVEBench 标为 `arXiv 2026`，不推测录用会议。
 
-主图来自原论文或官方项目，原样保存在 `assets/img/publications/`，点击可放大；图源与元数据来源一并记录在数据文件中。南京大学校徽取自学校办公室发布的视觉形象规范化标准 JPEG 资源，保持原图，来源见 `assets/credits/nju-emblem.json`；Google Scholar 图标使用已有 Font Awesome Free 6.7.2 许可。关于页直接输出 Markdown 渲染结果与该组件，不再经过主题的图片 CDN 改写，保证本地图随部署发布；文章正文仍保留原有转换流程。
+主图来自原论文或官方项目，原样保存在 `assets/img/publications/`，点击可放大；图源与元数据来源一并记录在数据文件中。南京大学校徽使用学校官网的透明单色 SVG，保留盾徽的原始矢量路径，并采用原 JPEG 校徽的主紫色 `#6e0f6d`；白色区域显示为透明，来源与处理记录见 `assets/credits/nju-emblem.json`；Google Scholar 图标使用已有 Font Awesome Free 6.7.2 许可。关于页直接输出 Markdown 渲染结果与该组件，不再经过主题的图片 CDN 改写，保证本地图随部署发布；文章正文仍保留原有转换流程。
 
 ## 视觉与动画
 
