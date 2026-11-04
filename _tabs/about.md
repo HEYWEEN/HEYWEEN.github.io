@@ -17,6 +17,8 @@ profile:
 
 Hi! I'm **Yiwen He (何翌闻)**, an undergraduate student in Software Engineering at **Nanjing University's Software Institute**, enrolled in 2024.
 
+I'm currently interested in **Multimodal Intelligence, World Models, and Agentic AI**.✨
+
 ## Education
 
 <div class="about-education" lang="en">
@@ -28,6 +30,10 @@ Hi! I'm **Yiwen He (何翌闻)**, an undergraduate student in Software Engineeri
   </div>
   <p class="education-date">Sep. 2024 – Present</p>
 </div>
+
+## Research Collaborations
+
+{% include blog/collaborations.html %}
 
 ## Publications
 

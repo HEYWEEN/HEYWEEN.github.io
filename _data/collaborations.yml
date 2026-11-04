@@ -1,0 +1,72 @@
+# Dates, collaboration relationships, and research topics were supplied by the author on 2026-11-04.
+- id: devops
+  period: Oct. 2025 – Present
+  organizations:
+    - name: DevOps+ Research Laboratory
+      url: https://softeng.nju.edu.cn/
+  affiliation: Software Institute, Nanjing University
+  people:
+    - name: Hongyu Kuang
+      url: https://software.nju.edu.cn/khy/index.html
+  topic: Sentiment analysis in software engineering.
+  marks_alignment: center
+  marks:
+    - image: /assets/img/collaborations/devopsplus.png
+      alt: DevOps+ Research Laboratory logo
+      width: 300
+      height: 50
+      variant: wordmark
+  sources:
+    - https://software.nju.edu.cn/English/Research/index.html
+    - https://software.nju.edu.cn/khy/index.html
+
+- id: link
+  period: Jul. 2025 – Oct. 2026
+  organizations:
+    - name: NJU LINK Lab
+      url: https://www.nju-link.com/
+  affiliation: School of Intelligence Science and Technology, Nanjing University
+  people:
+    - name: Jiaheng Liu
+      url: https://liujiaheng.github.io/
+  topic: Multimodal evaluation, with an emphasis on video understanding and editing benchmarks.
+  marks:
+    - image: /assets/img/collaborations/link-lab.png
+      alt: Large-scale Intelligence and Knowledge (LINK) Lab logo
+      width: 232
+      height: 320
+  sources:
+    - https://www.nju-link.com/en/
+    - https://liujiaheng.github.io/
+    - https://is.nju.edu.cn/6e/bb/c62217a749243/page.htm
+
+- id: multimodal-security
+  period: Sep. 2026 – Nov. 2026
+  organizations:
+    - name: Zhongguancun Academy
+      url: https://www.bza.edu.cn/en/
+    - name: UW–Madison
+      url: https://www.wisc.edu/
+  people:
+    - name: Yiyang Gu
+      url: https://www.bza.edu.cn/teacher/j9n3khin72s1jan0vp9gbehuyivdvcxr
+      affiliation: Zhongguancun Academy
+    - name: Xiao Luo
+      url: https://luoxiao12.github.io/index.html
+      affiliation: UW–Madison
+  topic: Adversarial robustness and security of multimodal large language models.
+  marks:
+    - image: /assets/img/collaborations/zhongguancun-academy.png
+      alt: Zhongguancun Academy logo
+      width: 382
+      height: 100
+      variant: wordmark
+    - image: /assets/img/collaborations/uw-madison.svg
+      alt: University of Wisconsin–Madison crest
+      width: 56
+      height: 88
+      variant: compact
+  sources:
+    - https://www.bza.edu.cn/teacher/j9n3khin72s1jan0vp9gbehuyivdvcxr
+    - https://stat.wisc.edu/staff/luo-xiao/
+    - https://luoxiao12.github.io/index.html

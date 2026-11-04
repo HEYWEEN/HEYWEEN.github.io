@@ -1,0 +1,37 @@
+{
+  "assets": [
+    {
+      "path": "/assets/img/collaborations/devopsplus.png",
+      "source_page": "https://softeng.nju.edu.cn/",
+      "source_element": "public_head.js logo image",
+      "source_asset": "https://softeng.nju.edu.cn/DFS/template/3043/images/cropped-lab-logo-2.png",
+      "width": 300,
+      "height": 50,
+      "modifications": "None; original PNG preserved."
+    },
+    {
+      "path": "/assets/img/collaborations/link-lab.png",
+      "source_page": "https://liujiaheng.github.io/",
+      "source_asset": "https://liujiaheng.github.io/images/link-lab-web.png",
+      "width": 232,
+      "height": 320,
+      "modifications": "None; original PNG preserved."
+    },
+    {
+      "path": "/assets/img/collaborations/zhongguancun-academy.png",
+      "source_page": "https://www.bza.edu.cn/en/",
+      "source_asset": "https://www.bza.edu.cn/en_adminapi/public/default/logo.png",
+      "width": 382,
+      "height": 100,
+      "modifications": "None; original PNG preserved."
+    },
+    {
+      "path": "/assets/img/collaborations/uw-madison.svg",
+      "source_page": "https://stat.wisc.edu/staff/luo-xiao/",
+      "source_element": ".uw-crest-logo svg",
+      "viewBox": "0 0 55.5 87.28",
+      "modifications": "Official inline SVG extracted without changing shapes or colors."
+    }
+  ],
+  "purpose": "Identify the research collaborators and institutions named in the author-provided experience."
+}

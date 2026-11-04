@@ -1218,6 +1218,7 @@ h1,h2,h3 {
     &:first-child { margin-top: 0; }
   }
   > p { max-width: 75ch; text-wrap: pretty; }
+  > p + p { margin-top: 12px; }
   strong { font-weight: 700; color: var(--ink); }
   a:focus-visible { outline-offset: 4px; }
 }
@@ -1236,6 +1237,61 @@ h1,h2,h3 {
   .education-emblem { width: 64px; height: auto; }
   .education-date { align-self: start; color: #65594f; font-size: 14px; line-height: 20px; }
 }
+
+/* Research collaborations share the academic page's type and original institution marks. */
+.collaborations { display: grid; gap: 32px; }
+
+.collaboration-entry {
+  display: grid;
+  grid-template-columns: 80px minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.collaboration-marks {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  padding-top: 4px;
+}
+
+.collaboration-marks--center {
+  align-self: center;
+  padding-top: 0;
+}
+
+.collaboration-logo { width: 64px; height: auto; object-fit: contain; }
+.collaboration-logo--wordmark { width: 80px; }
+.collaboration-logo--compact { width: 40px; }
+
+.collaboration-info {
+  min-width: 0;
+  font-size: 16px;
+  line-height: 24px;
+  p + p { margin-top: 4px; }
+  a {
+    color: var(--accent);
+    text-decoration: underline;
+    text-decoration-color: var(--accent-line);
+    text-underline-offset: 4px;
+    &:hover { color: var(--accent-hover); text-decoration-color: currentColor; }
+  }
+}
+
+.collaboration-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 16px;
+  align-items: baseline;
+  margin-bottom: 4px;
+
+  h3 { font-size: 18px; line-height: 28px; text-wrap: pretty; }
+  h3 a { color: var(--ink); text-decoration: none; }
+}
+
+.collaboration-period { color: #65594f; font-size: 14px; line-height: 20px; }
+.collaboration-affiliation { color: #65594f; }
+.collaboration-topic { text-wrap: pretty; }
 
 .about-honors {
   list-style: none;
@@ -1353,6 +1409,8 @@ h1,h2,h3 {
   .about-education { grid-template-columns: 64px minmax(0, 1fr); gap: 8px 24px; }
   .about-education .education-emblem { grid-row: span 2; }
   .about-education .education-date { grid-column: 2; }
+  .collaboration-heading { display: block; }
+  .collaboration-period { margin-top: 4px; }
 }
 
 @media (max-width: 760px) {
@@ -1379,6 +1437,10 @@ h1,h2,h3 {
   .about-content > h2 { margin-top: 40px; }
   .about-education { grid-template-columns: 48px minmax(0, 1fr); gap: 8px 16px; }
   .about-education .education-emblem { width: 48px; }
+  .collaboration-entry { grid-template-columns: 56px minmax(0, 1fr); gap: 16px; }
+  .collaboration-logo { width: 48px; }
+  .collaboration-logo--wordmark { width: 56px; }
+  .collaboration-logo--compact { width: 32px; }
   .publication-entry { grid-template-columns: minmax(0, 1fr); gap: 16px; }
   .publication-figure { max-width: 400px; }
   .publication-figure img { max-height: 240px; }

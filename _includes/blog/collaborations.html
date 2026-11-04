@@ -1,0 +1,18 @@
+<div class="collaborations">
+  {% for collaboration in site.data.collaborations %}
+  <article class="collaboration-entry" aria-labelledby="collaboration-{{ collaboration.id }}">
+    <div class="collaboration-marks{% if collaboration.marks_alignment == 'center' %} collaboration-marks--center{% endif %}">
+      {% for mark in collaboration.marks %}<img class="collaboration-logo{% if mark.variant %} collaboration-logo--{{ mark.variant }}{% endif %}" src="{{ mark.image | relative_url }}" alt="{{ mark.alt | escape }}" width="{{ mark.width }}" height="{{ mark.height }}" loading="lazy">{% endfor %}
+    </div>
+    <div class="collaboration-info">
+      <div class="collaboration-heading">
+        <h3 id="collaboration-{{ collaboration.id }}">{% for organization in collaboration.organizations %}{% unless forloop.first %} &amp; {% endunless %}<a href="{{ organization.url }}">{{ organization.name | escape }}</a>{% endfor %}</h3>
+        <p class="collaboration-period">{{ collaboration.period }}</p>
+      </div>
+      {% if collaboration.affiliation %}<p class="collaboration-affiliation">{{ collaboration.affiliation }}</p>{% endif %}
+      <p class="collaboration-people">With {% for person in collaboration.people %}{% unless forloop.first %} and {% endunless %}<a href="{{ person.url }}">{{ person.name }}</a>{% if person.affiliation %} ({{ person.affiliation }}){% endif %}{% endfor %}.</p>
+      <p class="collaboration-topic">{{ collaboration.topic }}</p>
+    </div>
+  </article>
+  {% endfor %}
+</div>

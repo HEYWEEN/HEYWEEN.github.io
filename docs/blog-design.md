@@ -2,7 +2,7 @@
 
 ## 页面结构
 
-网站仅使用亮色。主导航固定为首页、关于、文章；首页为全宽落日封面、全部分类卡片和简短个人介绍的上下布局；具体文章列表与筛选保留在文章页。首页不再逐篇列文章、显示分页或下滑提示。内页导航与页面使用相同底色，不设独立白色条带或分隔线；首页封面桌面约占 88% 视口高度，手机约占 86%，并按屏幕尺寸设置最小和最大高度。页眉名称不带装饰圆点，页脚只保留站点名和版权；GitHub、邮件、bilibili 三个图标入口放在首页个人介绍的学院名称下方；诗句只在首页封面展示。关于页参考 [Jinshan Liu 的学术主页](https://shanhe321.github.io/) 的双栏结构，顶部主导航保持不变。桌面左侧为 sticky 个人信息栏，包含原头像、中英文姓名、学校、邮件和 GitHub，Google Scholar 由 `profile.scholar` 配置后显示；右侧依次为 Biography、Education、Publications、Honors。760px 及以下改为个人信息在上、正文在下，620px 及以下论文改为上下排列。资料与正文由 `_tabs/about.md` 维护，Education 展示南京大学官方校徽；Honors 使用英文 `2026 National Scholarship, Ministry of Education of China`。关于页继续使用原衬线字体与暖色，左上角字标保留原无衬线字体；正文 18px、手机 16px，论文作者 14px、简介 16px；这些设置不影响其他页面。
+网站仅使用亮色。主导航固定为首页、关于、文章；首页为全宽落日封面、全部分类卡片和简短个人介绍的上下布局；具体文章列表与筛选保留在文章页。首页不再逐篇列文章、显示分页或下滑提示。内页导航与页面使用相同底色，不设独立白色条带或分隔线；首页封面桌面约占 88% 视口高度，手机约占 86%，并按屏幕尺寸设置最小和最大高度。页眉名称不带装饰圆点，页脚只保留站点名和版权；GitHub、邮件、bilibili 三个图标入口放在首页个人介绍的学院名称下方；诗句只在首页封面展示。关于页参考 [Jinshan Liu 的学术主页](https://shanhe321.github.io/) 的双栏结构，顶部主导航保持不变。桌面左侧为 sticky 个人信息栏，包含原头像、中英文姓名、学校、邮件和 GitHub，Google Scholar 由 `profile.scholar` 配置后显示；右侧依次为 Biography、Education、Research Collaborations、Publications、Honors。Biography 追加用户指定的多模态智能、世界模型与 Agentic AI 兴趣句。760px 及以下改为个人信息在上、正文在下，620px 及以下论文改为上下排列。资料与正文由 `_tabs/about.md` 维护，Education 展示南京大学官方校徽；Honors 使用英文 `2026 National Scholarship, Ministry of Education of China`。关于页继续使用原衬线字体与暖色，左上角字标保留原无衬线字体；正文 18px、手机 16px，论文作者 14px、简介 16px；这些设置不影响其他页面。
 
 全部文章仍由 `_posts/` 的真实 Markdown 渲染，默认永久链接继续使用 `/posts/:title/`。正文通过 Chirpy 的 `refactor-content.html` 处理表格、图片、代码和标题锚点，页面外壳及交互独立维护，不加载旧主题的界面脚本。代码高亮、行号、复制，MathJax 的 physics 与自定义宏，以及原 Giscus Discussions 配置均保留。
 
@@ -17,6 +17,12 @@
 分类卡片参考精选分类的横向 3D 翻面：桌面悬停或键盘聚焦时，0.6 秒翻到文章链接；触屏和窄屏点击封面翻看，再点文章标题进入，也可通过翻面按钮返回。禁用 JavaScript 时链接仍可进入完整文章页。减少动态效果时立即切换正反面，不播放翻转过渡。
 
 `paginate: null` 停止生成首页文章分页。原 `/page2/` 至 `/page11/` 由插件保留为文章页的客户端跳转入口，设为 `noindex,follow` 并排除在站点地图之外；它们不是 HTTP 301，也不会继续生成重复首页。
+
+## 研究合作条目
+
+`_data/collaborations.yml` 保存合作单位、起止月份、合作者、研究方向、主页和标识，`_includes/blog/collaborations.html` 渲染在 Education 之后。三段日期与个人合作关系来自用户提供的信息，栏目使用 Research Collaborations，不附加未经确认的实习职位或成果。DevOps+ Research Laboratory 是南京大学软件研发效能实验室的官方英文名称；LINK 学院名称使用 School of Intelligence Science and Technology。顾怿洋（Yiyang Gu）的机构标为 Zhongguancun Academy，罗霄（Xiao Luo）的机构标为 UW–Madison；页面分别标清，不将两人的隶属混写。
+
+安全合作方向表述为 adversarial robustness and security of multimodal large language models，描述研究主题，不宣称具体攻击方法或评测成果。DevOps+ 横向字标来自实验室官网，LINK 标识来自导师官方主页，UW 盾徽取自 UW 统计系官网原始 SVG，中关村学院字标取自学院英文官网；来源与原始尺寸记录在 `assets/credits/collaborations.json`，本地文件随站点发布并保留原比例。LINK 入口使用用户指定的官网 `https://www.nju-link.com/`。
 
 ## 论文条目
 
