@@ -1,0 +1,130 @@
+.category-picker {
+  position: relative;
+  min-width: 0;
+}
+
+.category-picker-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  width: 100%;
+  min-height: 48px;
+  padding: 8px 16px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--paper);
+  color: var(--ink);
+  text-align: left;
+  font-size: 15px;
+}
+
+.category-picker-trigger:hover,
+.category-picker-trigger[aria-expanded="true"] {
+  border-color: #c9c1b7;
+  background: #faf8f4;
+}
+
+.category-picker-trigger:focus-visible {
+  outline: 2px solid #b5aa9e;
+  outline-offset: 3px;
+}
+
+.category-picker-trigger svg {
+  flex: 0 0 18px;
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: var(--muted);
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.category-picker-trigger[aria-expanded="true"] svg {
+  transform: rotate(180deg);
+}
+
+.category-picker-options {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  z-index: 22;
+  width: max(100%, min(290px, 83vw));
+  max-height: min(360px, max(130px, 100dvh - 225px));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 6px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--canvas);
+  box-shadow: 0 12px 32px #332c2812;
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar { display: none; }
+}
+
+.category-picker-option {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  min-height: 42px;
+  padding: 9px 10px;
+  border-radius: 7px;
+  color: var(--ink);
+  text-align: left;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.category-picker-option:hover,
+.category-picker-option:focus-visible {
+  background: #f6f3ee;
+  outline: 2px solid #dfd8cf;
+  outline-offset: -2px;
+}
+
+.category-picker-option[aria-selected="true"] {
+  background: #eee9e2;
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.category-picker-check {
+  flex: 0 0 14px;
+  opacity: 0;
+}
+
+.category-picker-option[aria-selected="true"] .category-picker-check {
+  opacity: 1;
+}
+
+.category-picker-count {
+  margin-left: auto;
+  opacity: .7;
+  font-size: 12px;
+}
+
+.catalog-empty {
+  padding: 46px 0 58px;
+  color: var(--muted);
+
+  h2 {
+    color: var(--ink);
+    font-size: 20px;
+    font-weight: 550;
+    margin-bottom: 10px;
+  }
+
+  p {
+    font-size: 14px;
+    margin-bottom: 18px;
+  }
+
+  button,
+  a {
+    color: var(--accent);
+    font-size: 13px;
+  }
+}

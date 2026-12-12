@@ -1,3 +1,5 @@
 <footer class="site-footer">
-  <div><a href="{{ '/' | relative_url }}">HEYWEEN</a><p>© {{ 'now' | date: '%Y' }} 何翌闻</p></div>
+  <a class="wordmark" href="{{ '/' | relative_url }}">{% include blog/glyph.html name="sun" %}HEYWEEN</a>
+  <p>© {{ 'now' | date: '%Y' }} {{ site.social.name }}</p>
+  <a href="#main" class="back-top" aria-label="回到顶部">{% include blog/glyph.html name="up" %}</a>
 </footer>

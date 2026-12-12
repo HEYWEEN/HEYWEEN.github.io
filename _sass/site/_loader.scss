@@ -1,0 +1,194 @@
+.intro {
+  position: fixed;
+  inset: 0;
+  z-index: 99;
+  background: #fffdf9;
+  display: grid;
+  place-items: center;
+  isolation: isolate;
+}
+
+.intro-inner {
+  text-align: center;
+  position: relative;
+  top: -10px;
+}
+
+.intro-character {
+  width: min(320px, 82vw);
+  margin: 0 auto;
+}
+
+.intro:focus { outline: none; }
+
+/* Eight registered, hand-drawn frames; mirror the whole scene to charge right. */
+.capybara {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1;
+  isolation: isolate;
+}
+
+.capybara-facing,
+.capybara-charge,
+.capybara-frames {
+  position: absolute;
+  inset: 0;
+}
+
+.capybara-facing { transform: scaleX(-1); }
+.capybara-charge { animation: capy-charge 1.28s ease-in-out infinite; }
+
+.capybara-frames {
+  background-repeat: no-repeat;
+  background-size: 400% 200%;
+  animation: capy-sprint .64s steps(1, end) infinite;
+}
+
+.capybara-wind {
+  position: absolute;
+  inset: 9% -8%;
+  z-index: -1;
+  overflow: hidden;
+  opacity: .3;
+}
+
+.capybara-wind i {
+  position: absolute;
+  width: 42px;
+  height: 1.2px;
+  border-radius: 100%;
+  background: #423127;
+  transform: rotate(-8deg);
+  animation: capy-wind .4s linear infinite;
+}
+
+.capybara-wind i:nth-child(1) { top: 20%; left: 6%; width: 34px; animation-delay: -.08s; }
+.capybara-wind i:nth-child(2) { top: 30%; left: 36%; width: 52px; animation-delay: -.29s; }
+.capybara-wind i:nth-child(3) { top: 57%; left: 72%; width: 24px; animation-delay: -.19s; }
+.capybara-wind i:nth-child(4) { top: 77%; left: 17%; width: 62px; animation-delay: -.35s; }
+.capybara-wind i:nth-child(5) { top: 86%; left: 56%; width: 28px; animation-delay: -.02s; }
+.capybara-wind i:nth-child(6) { top: 9%; left: 62%; width: 38px; animation-delay: -.17s; }
+.capybara-wind i:nth-child(7) { top: 66%; left: 4%; width: 31px; animation-delay: -.25s; }
+
+/* Cell order 0,1,5,7,4,2,6,3; offsets register the fish's face, preserving drawn poses. */
+@keyframes capy-sprint {
+  0%, 100% { background-position: 0 0; translate: -.68% -2.70%; }
+  12.5% { background-position: 33.333333% 0; translate: -.68% -.90%; }
+  25% { background-position: 33.333333% 100%; translate: -.45% 5.63%; }
+  37.5% { background-position: 100% 100%; translate: 2.70% 4.73%; }
+  50% { background-position: 0 100%; translate: -.90% 6.08%; }
+  62.5% { background-position: 66.666667% 0; translate: 2.93% 1.58%; }
+  75% { background-position: 66.666667% 100%; translate: 1.13% 5.86%; }
+  87.5% { background-position: 100% 0; translate: 2.03% 1.13%; }
+}
+
+@keyframes capy-wind {
+  0% { translate: -100px 12px; opacity: 0; }
+  18%, 80% { opacity: 1; }
+  100% { translate: 180px -17px; opacity: 0; }
+}
+
+@keyframes capy-charge {
+  0%, 100% { translate: 3px 0; rotate: -1deg; }
+  45% { translate: -4px 0; rotate: 0deg; }
+  70% { translate: -1px 0; rotate: -.5deg; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .capybara-wind { display: none; }
+}
+
+/* Only the selected scene receives its image URL from the loader registry. */
+.intro-loader {
+  width: 100%;
+  aspect-ratio: 1;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+}
+
+.intro-loader--sheet {
+  background-size: 400% 200%;
+  background-position: 0 0;
+  animation: intro-loader-frames var(--intro-loader-duration, 1s) steps(1, end) infinite;
+}
+
+.intro-loader--spin {
+  animation: intro-loader-turn var(--intro-loader-duration, 1.4s) linear infinite;
+  transform-origin: center;
+}
+
+.intro-character .intro-loader--spin {
+  width: 60%;
+  margin-inline: auto;
+}
+
+.intro-loader--sleep {
+  position: relative;
+  isolation: isolate;
+}
+
+.intro-loader--sleep::before,
+.intro-loader--sleep::after {
+  content: '';
+  position: absolute;
+  pointer-events: none;
+}
+
+.intro-loader--sleep::before {
+  z-index: 0;
+  top: 32%;
+  left: 5%;
+  width: 90%;
+  height: 62%;
+  border-radius: 42% 58% 46% 54% / 10% 12% 42% 44%;
+  background: #d8f1fb;
+  box-shadow: inset 0 0 10px rgba(240, 249, 250, .65);
+}
+
+.intro-loader--sleep::after {
+  z-index: 2;
+  top: 30%;
+  left: 5%;
+  width: 90%;
+  height: 64%;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 192' preserveAspectRatio='none'%3E%3Cpath d='M4 6C22 2 39 10 58 5S91 9 111 5S145 11 165 5S203 10 234 4C243 57 242 111 232 151C216 181 170 190 120 192C63 191 20 181 8 151C0 109 0 58 4 6Z' fill='%23d8f1fb' fill-opacity='.17'/%3E%3Cpath d='M4 6C22 2 39 10 58 5S91 9 111 5S145 11 165 5S203 10 234 4M31 21C52 15 69 26 89 20S125 25 148 20S185 24 207 19' fill='none' stroke='%2384adbe' stroke-opacity='.8' stroke-width='1.7' stroke-linecap='round'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+}
+
+.intro-loader__fish {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background-repeat: no-repeat;
+  background-position: 0 0;
+  background-size: 400% 200%;
+  transform-origin: 50% 58%;
+  animation: intro-loader-frames var(--intro-loader-duration, 1.6s) steps(1, end) infinite,
+    intro-loader-drift 5.6s cubic-bezier(.45, 0, .55, 1) infinite;
+}
+
+@keyframes intro-loader-drift {
+  0%, 100% { transform: translate(-4%, 0) rotate(-1deg); }
+  50% { transform: translate(4%, 1.5%) rotate(1deg); }
+}
+
+@keyframes intro-loader-frames {
+  0%, 100% { background-position: 0 0; }
+  12.5% { background-position: 33.333333% 0; }
+  25% { background-position: 66.666667% 0; }
+  37.5% { background-position: 100% 0; }
+  50% { background-position: 0 100%; }
+  62.5% { background-position: 33.333333% 100%; }
+  75% { background-position: 66.666667% 100%; }
+  87.5% { background-position: 100% 100%; }
+}
+
+@keyframes intro-loader-turn {
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .intro-loader,
+  .intro-loader__fish { animation: none !important; }
+}

@@ -1,28 +1,71 @@
 ---
 layout: default
 ---
-<section class="hero">
-  <img class="hero-image" src="{{ site.blog.background | relative_url }}" alt="" fetchpriority="high" width="3841" height="2161">
-  <div class="hero-shade"></div><div class="hero-copy"><img class="hero-avatar" src="{{ site.blog.avatar | relative_url }}" alt="HEYWEEN 的头像" width="2048" height="2048"><h1><span class="sr-only">HEYWEEN's Blog</span>{% include blog/hero-title.svg %}</h1><p class="hero-poem"><span class="sr-only">{{ site.tagline | escape }}</span><span class="poem-line" aria-hidden="true">{% include blog/poem-line-1.svg %}</span><span class="poem-divider" aria-hidden="true">，</span><span class="poem-line" aria-hidden="true">{% include blog/poem-line-2.svg %}</span></p></div>
-  <svg class="hero-wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M-40 22C220 75 420 0 700 32S1190 85 1480 16V100H-40Z" fill="#fff" opacity=".38"/><path d="M-40 50C230 12 390 76 660 46S1190 20 1480 54V100H-40Z" fill="#fff" opacity=".6"/><path d="M-40 58C270 83 400 35 700 56S1150 83 1480 57V100H-40Z" fill="#fffdf9"/></svg>
-</section>
-<div class="home-content" id="discover-content">
-  <div class="home-lower"><section aria-labelledby="home-categories-title"><div class="section-heading"><h2 id="home-categories-title">文章分类</h2><a href="{{ '/articles/' | relative_url }}">全部文章 ↗</a></div><div class="topic-grid">
-    {% for category in site.data.blog_catalog.categories %}{% include blog/category-card.html category=category index=forloop.index %}{% endfor %}
-  </div></section>
-  <aside class="home-side">
-    <div class="profile-note">
-      <img src="{{ site.blog.avatar | relative_url }}" alt="何翌闻" width="2048" height="2048" loading="lazy">
-      <h3>何翌闻</h3>
-      <p>南京大学软件学院</p>
-      <nav class="profile-social" aria-label="社交链接">
-        <a href="https://github.com/HEYWEEN" aria-label="GitHub" title="GitHub" target="_blank" rel="noopener noreferrer"><img src="{{ '/assets/img/icons/github.svg' | relative_url }}" alt="" width="20" height="20"></a>
-        <a href="mailto:yiwenhe@smail.nju.edu.cn" aria-label="邮件" title="邮件"><img src="{{ '/assets/img/icons/envelope.svg' | relative_url }}" alt="" width="20" height="20"></a>
-        {% assign bilibili = site.data.contact | where: 'type', 'bilibili' | first %}<a href="{{ bilibili.url }}" aria-label="bilibili" title="bilibili" target="_blank" rel="noopener noreferrer"><img src="{{ '/assets/img/icons/bilibili.svg' | relative_url }}" alt="" width="20" height="20"></a>
-      </nav>
-      <a class="text-link profile-action" href="{{ '/about/' | relative_url }}"><img src="{{ '/assets/img/icons/capybara-head.webp' | relative_url }}" alt="" width="32" height="32" loading="lazy">关于我</a>
-      <a id="relax" class="text-link profile-action" href="#relax"><img src="{{ '/assets/img/icons/sacabambaspis-head.webp' | relative_url }}" alt="" width="32" height="32" loading="lazy">放松一下</a>
-    </div>
-  </aside>
+<section class="hero" aria-labelledby="home-title">
+  {% include blog/sky.html %}
+  <div class="hero-copy">
+    <h1 id="home-title">
+      <span class="sr-only">HEYWEEN's Blog</span>
+      {% include blog/hero-title.svg %}
+      <svg class="paper-plane" viewBox="0 0 152 100" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path class="flight" d="M3 96C31 92 63 77 53 60C49 54 38 55 37 63C34 86 84 74 109 38" stroke-width="1.8" stroke-dasharray="5 6"/>
+        <path d="M94 22 146 5 126 48l-14-15-7 8 1-12z" stroke-width="2.2" fill="currentColor" fill-opacity=".08"/>
+        <path d="m106 29 40-24-34 28" stroke-width="2.2"/>
+      </svg>
+    </h1>
+    <p class="hero-poem">
+      <span class="sr-only">{{ site.tagline | escape }}</span>
+      <span class="poem-line" aria-hidden="true">{% include blog/poem-line-1.svg %}</span>
+      <span class="poem-line" aria-hidden="true">{% include blog/poem-line-2.svg %}</span>
+    </p>
   </div>
+  <button type="button" class="view-sky" aria-label="只看风景" title="只看风景" hidden>{% include blog/glyph.html name="scenery" %}</button>
+  <svg class="hero-wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M-40 22C220 75 420 0 700 32S1190 85 1480 16V100H-40Z" fill="#ffc894" opacity=".33"/>
+    <path d="M-40 50C230 12 390 76 660 46S1190 20 1480 54V100H-40Z" fill="#ffe4cb" opacity=".68"/>
+    <path d="M-40 58C270 83 400 35 700 56S1150 83 1480 57V100H-40Z" fill="var(--canvas)"/>
+  </svg>
+</section>
+<dialog id="landscape" aria-label="落日风景">
+  <button type="button" aria-label="退出风景模式">{% include blog/glyph.html name="close" %}</button>
+</dialog>
+
+{% assign about = site.tabs | where: 'layout', 'about' | first %}
+{% assign profile = about.profile %}
+<div class="home-content">
+  <section class="home-profile" aria-labelledby="home-name">
+    <a href="{{ '/about/' | relative_url }}" class="avatar-link">{% include blog/avatar.html class="home-avatar" name=profile.name %}</a>
+    <div class="home-identity">
+      <h2 id="home-name">{{ profile.name }} <span lang="en">{{ profile.english_name }}</span></h2>
+      <div class="identity-meta">
+        <p>南京大学软件学院</p>
+        <nav class="profile-social" aria-label="社交链接">
+          <a href="{{ profile.github }}" aria-label="GitHub" title="GitHub" target="_blank" rel="noopener noreferrer"><img src="{{ '/assets/img/icons/github.svg' | relative_url }}" alt="" width="20" height="20"></a>
+          <a href="mailto:{{ profile.email }}" aria-label="邮件" title="邮件"><img src="{{ '/assets/img/icons/envelope.svg' | relative_url }}" alt="" width="20" height="20"></a>
+          {% assign bilibili = site.data.contact | where: 'type', 'bilibili' | first %}
+          <a href="{{ bilibili.url }}" aria-label="bilibili" title="bilibili" target="_blank" rel="noopener noreferrer"><img src="{{ '/assets/img/icons/bilibili.svg' | relative_url }}" alt="" width="20" height="20"></a>
+        </nav>
+      </div>
+    </div>
+    <div class="profile-actions">
+      <a class="profile-action" href="{{ '/about/' | relative_url }}"><img src="{{ '/assets/img/icons/capybara-head.webp' | relative_url }}" alt="" width="36" height="36">关于我</a>
+      <a id="relax" hidden class="profile-action" href="#relax"><img src="{{ '/assets/img/icons/sacabambaspis-head.webp' | relative_url }}" alt="" width="36" height="36">放松一下</a>
+    </div>
+  </section>
+
+  <section aria-labelledby="home-categories-title" id="discover-content">
+    <div class="section-heading">
+      <h2 id="home-categories-title">文章分类</h2>
+      <div class="view-switch" role="group" aria-label="分类视图" hidden>
+        <button type="button" data-view="grid" aria-pressed="true" aria-label="封面视图">{% include blog/glyph.html name="grid" %}</button>
+        <button type="button" data-view="list" aria-pressed="false" aria-label="列表视图">{% include blog/glyph.html name="list" %}</button>
+      </div>
+      <a href="{{ '/articles/' | relative_url }}">全部文章 {% include blog/glyph.html name="arrow" %}</a>
+    </div>
+    <div class="topic-grid">
+      {% for category in site.data.blog_catalog.categories %}
+        {% include blog/category-card.html category=category index=forloop.index %}
+      {% endfor %}
+    </div>
+  </section>
 </div>

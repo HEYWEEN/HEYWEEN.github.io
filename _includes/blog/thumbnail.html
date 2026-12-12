@@ -1,0 +1,6 @@
+{%- assign filename = include.image | split: '/' | last | split: '.' | first -%}
+{%- assign thumbnail_path = '/assets/img/sized/' | append: filename | append: '.webp' -%}
+{%- assign thumbnail = site.static_files | where: "path", thumbnail_path | first -%}
+<img src="{{ include.image | relative_url }}"{% if thumbnail %} srcset="{{ thumbnail.path | relative_url }} 1x"{% endif %}
+     alt="{{ include.alt | escape }}" width="{{ include.width }}" height="{{ include.height }}"
+     loading="lazy" decoding="async"{% if include.position %} style="object-position:{{ include.position | escape }}"{% endif %}>

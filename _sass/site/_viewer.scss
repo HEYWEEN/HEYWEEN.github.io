@@ -1,0 +1,65 @@
+/* Full-resolution image viewer */
+dialog {
+  width: min(620px,calc(100% - 36px));
+  padding: 30px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  color: var(--ink);
+  box-shadow: 0 25px 100px #593d2422;
+}
+
+dialog::backdrop {
+  background: #4c352450;
+  backdrop-filter: blur(5px);
+}
+
+#image-dialog {
+  width: fit-content;
+  max-width: min(1320px, calc(100vw - 48px));
+  max-height: calc(100dvh - 64px);
+  padding: 46px 20px 20px;
+  overflow: auto;
+  background: var(--paper);
+  border-radius: 12px;
+  overscroll-behavior: contain;
+
+  img {
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: calc(100dvh - 140px);
+    object-fit: contain;
+    margin: 0 auto;
+    border-radius: 4px;
+  }
+
+  &::backdrop {
+    background: #4c352465;
+  }
+}
+
+#close-image {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  color: #9d7b5c;
+  font: 400 26px/1 var(--sans);
+  transition: color .2s, background .2s;
+
+  &:hover {
+    background: var(--accent-pale);
+    color: var(--accent);
+  }
+}
+
+@media (max-width: 620px) {
+  #image-dialog {
+    max-width: calc(100vw - 20px);
+    max-height: calc(100dvh - 30px);
+    padding: 48px 10px 10px;
+    img { max-height: calc(100dvh - 100px); }
+  }
+}

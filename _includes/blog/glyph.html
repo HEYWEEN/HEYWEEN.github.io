@@ -1,0 +1,21 @@
+<svg class="glyph" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  {% case include.name %}
+    {% when 'sun' %}
+      <path d="M2 15.5c3-1 5.1-.7 9.6.2s7.2 1.3 10.4.1M5 19c2.8-.6 4.2-.3 6.7.3s4.3.9 6.8.5M6 14.7a6 6 0 1 1 11.9 1M12 2v2.6M4 5l1.8 2M1.2 10.8l2.2.6M20 5l-1.8 2m4.6 3.8-2.2.6"/>
+    {% when 'dice' %}
+      <g transform="rotate(14 12 12)"><rect x="3.7" y="3.7" width="16.6" height="16.6" rx="4"/><path stroke-width="2.8" d="M8.4 8.4h.01M12 12h.01M15.6 15.6h.01"/></g>
+    {% when 'scenery' %}
+      <path d="M8 3H5a2 2 0 0 0-2 2v3m13-5h3a2 2 0 0 1 2 2v3M3 16v3a2 2 0 0 0 2 2h3m8 0h3a2 2 0 0 0 2-2v-3M6 16l5-6 4.5 6m-1.8-2.4 2.2-2.5 2.4 3.3"/><circle cx="15.8" cy="7.5" r="1"/>
+    {% when 'grid' %}
+      <rect x="3" y="3" width="7" height="7" rx="1.6"/><rect x="14" y="3" width="7" height="7" rx="1.6"/><rect x="3" y="14" width="7" height="7" rx="1.6"/><rect x="14" y="14" width="7" height="7" rx="1.6"/>
+    {% when 'list' %}
+      <path d="M8 5h13M8 12h13M8 19h13M3 5h.4M3 12h.4M3 19h.4"/>
+    {% when 'arrow' %}<path d="M3 12h17m-6-6 6 6-6 6"/>
+    {% when 'up' %}<path d="M12 21V4m-7 7 7-7 7 7"/>
+    {% when 'close' %}<path d="m5 5 14 14M19 5 5 19"/>
+    {% when 'zoom' %}<circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6M10 7v6M7 10h6"/>
+    {% when 'search' %}<circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/>
+    {% when 'paper' %}<path d="M5 2.5h9l5 5v14H5zM14 3v5h5m-10 4h6m-6 4h5"/>
+    {% when 'project' %}<path d="M3 5h7l2 2h9v12H3zM3 10h18"/>
+  {% endcase %}
+</svg>

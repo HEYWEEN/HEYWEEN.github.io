@@ -1,0 +1,228 @@
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  height: 66vh;
+  height: clamp(480px, 66svh, 850px);
+  background: #5b4879;
+  color: white;
+  --focus: white;
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(#20144155, #321b4d55 43%, transparent 72%);
+  }
+}
+.hero-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 58%;
+  z-index: -2;
+}
+.hero-copy {
+  position: absolute;
+  top: 39%;
+  width: 100%;
+  transform: translateY(-50%);
+  display: grid;
+  justify-items: center;
+  filter: drop-shadow(0 2px 5px #38203259);
+  h1 { position: relative; width: clamp(410px, 39vw, 610px); }
+}
+.hero-title-lettering, .poem-lettering { width: 100%; overflow: visible; }
+.paper-plane {
+  width: 24%;
+  position: absolute;
+  top: -47%;
+  left: 101%;
+  color: #fffaee;
+  transform-origin: left bottom;
+  animation: flight .85s var(--ease);
+}
+@keyframes flight {
+  from { opacity: 0; transform: translate(-14px, 9px) rotate(5deg); }
+}
+.hero-poem {
+  display: flex;
+  gap: 1.2em;
+  color: #fff9eb;
+  margin-top: clamp(19px, 2.6vh, 34px);
+}
+.poem-line { width: clamp(165px, 13.7vw, 218px); }
+.view-sky, #landscape button {
+  position: absolute;
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  right: calc(var(--gutter) - 10px);
+  bottom: 60px;
+  border-radius: 50%;
+  color: #fffef6;
+  transition: background .24s;
+  .glyph { width: 23px; height: 23px; }
+  &:hover { background: #ffffff24; }
+}
+#landscape {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border-radius: 0;
+  border: 0;
+  background: #1a1021;
+  isolation: isolate;
+  --focus: #fff;
+  button { inset: 16px 16px auto auto; background: #20142e80; }
+  button:hover { background: #20142ed9; }
+  &[open] .hero-image { animation: panorama .65s var(--ease); }
+}
+@keyframes panorama { from { transform: scale(1.05); opacity: .65; } }
+.hero-wave {
+  position: absolute;
+  bottom: -1px;
+  width: 100%;
+  height: clamp(48px, 4.6vw, 76px);
+  pointer-events: none;
+  path {
+    transform-box: fill-box;
+    transform-origin: 50% 100%;
+    animation: shore 5.2s ease-in-out -1.3s infinite alternate;
+  }
+  path:nth-child(2) { animation-duration: 6.8s; animation-delay: -4.2s; animation-direction: alternate-reverse; }
+  path:nth-child(3) { animation-duration: 8.6s; animation-delay: -6.4s; }
+}
+@keyframes shore {
+  from { transform: translateX(-8%) scale(1.28,.94); }
+  to { transform: translateX(8%) scale(1.28,1.10); }
+}
+
+.home-profile {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: clamp(20px, 2.3vw, 36px);
+  padding-block: 14px var(--section);
+}
+.avatar-link {
+  align-self: start;
+  margin-top: -77px;
+  border-radius: 50%;
+  transition: transform .4s var(--ease);
+  &:hover { transform: rotate(-5deg); }
+}
+.home-avatar {
+  width: clamp(128px, 11vw, 160px);
+  height: auto;
+  border-radius: 50%;
+  border: 6px solid var(--canvas);
+}
+.home-identity h2 {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  font: 700 32px/1.3 var(--serif);
+  span { font-size: 21px; font-weight: 400; }
+}
+.identity-meta, .profile-social, .profile-actions, .profile-action {
+  display: flex;
+  align-items: center;
+}
+.identity-meta {
+  margin-top: 4px;
+  color: var(--muted);
+  gap: 18px;
+  p { font-size: 15px; letter-spacing: .03em; }
+}
+.profile-social {
+  gap: 3px;
+  &::before { content: ""; height: 14px; width: 1px; background: #d6c9be; margin-right: 4px; }
+  a {
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 40px;
+    opacity: .76;
+    transition: opacity .2s, transform .3s var(--ease);
+    &:hover { opacity: 1; transform: translateY(-3px); }
+  }
+  img { width: 19px; height: 19px; object-fit: contain; }
+}
+.profile-actions { margin-left: auto; gap: clamp(26px, 3.4vw, 50px); }
+.profile-action {
+  gap: 10px;
+  min-height: 44px;
+  font-size: 16px;
+  font-weight: 500;
+  img { object-fit: contain; transition: transform .4s var(--ease); }
+  &:hover { color: var(--accent); }
+  &:hover img { transform: translateY(-3px) rotate(-12deg); }
+}
+@media (min-aspect-ratio: 2/1) {
+  .hero-image { object-position: 50% 64%; }
+}
+@media (max-width: 1000px) {
+  .hero { height: clamp(440px, 55svh, 670px); }
+  .hero-image { object-position: 42% center; }
+  .home-profile { gap: 20px; }
+  .home-identity h2 { font-size: 28px; }
+  .home-avatar { width: 122px; }
+  .avatar-link { margin-top: -52px; }
+  .profile-actions { gap: 18px; }
+  .profile-action { font-size: 15px; gap: 6px; }
+  .profile-action img { width: 30px; }
+}
+@media (max-width: 820px) {
+  .identity-meta { gap: 0; flex-direction: column; align-items: start; }
+  .profile-social { margin-left: -8px; }
+  .profile-social::before { display: none; }
+  .home-profile { align-items: start; }
+  .profile-actions { padding-top: 12px; }
+}
+@media (max-width: 700px) {
+  .hero { height: 55vh; height: clamp(380px, 55svh, 540px); }
+  .hero-image { object-position: 38% center; }
+  .hero-copy { top: 39%; }
+  .hero-copy h1 { width: min(74vw, 374px); }
+  .paper-plane { top: -78%; left: 90%; width: 23%; }
+  .hero-poem { margin-top: 18px; gap: 13px; }
+  .poem-line { width: min(34vw, 164px); }
+  .view-sky { bottom: 38px; }
+  .home-profile {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 15px 17px;
+    padding: 6px 0 36px;
+    align-items: start;
+  }
+  .home-avatar { width: clamp(88px, 25vw, 114px); border-width: 4px; }
+  .avatar-link { margin-top: -42px; }
+  .home-identity h2 { font-size: 25px; gap: 10px; }
+  .home-identity h2 span { font-size: 17px; }
+  .identity-meta { margin-top: 4px; }
+  .identity-meta p { font-size: 14px; }
+  .home-identity, .identity-meta { display: contents; }
+  .home-identity h2, .identity-meta p { grid-column: 2; }
+  .identity-meta p { margin-top: -10px; }
+  .avatar-link { grid-row: 1 / 3; }
+  .profile-social { grid-column: 1; margin-block: auto; gap: 1px; }
+  .profile-social a { width: 35px; }
+  .profile-social img { width: 18px; height: 18px; }
+  .profile-actions { padding-top: 0; grid-column: 2; gap: clamp(16px, 6vw, 34px); }
+  .profile-action { font-size: 14px; }
+  .profile-action img { width: 27px; }
+}
+@media (max-width: 359px) {
+  .profile-actions { gap: 10px; }
+  .profile-action { font-size: 13px; gap: 4px; }
+  .profile-action img { width: 23px; }
+  .profile-social a { width: 31px; }
+}
