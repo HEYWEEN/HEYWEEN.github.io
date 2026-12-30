@@ -18,7 +18,9 @@ layout: default
     <nav class="about-nav" lang="en" aria-label="On this page">
       <a href="#biography">Biography</a>
       <a href="#education">Education</a>
-      <a href="#research-collaborations">Research Collaborations</a>
+      {% if page.profile.show_collaborations %}
+        <a href="#research-collaborations">Research Collaborations</a>
+      {% endif %}
       <a href="#publications">Publications</a>
       <a href="#honors">Honors</a>
     </nav>

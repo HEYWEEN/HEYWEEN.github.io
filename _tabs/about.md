@@ -4,6 +4,7 @@ title: 关于
 icon: fas fa-info-circle
 order: 2
 profile:
+  show_collaborations: false
   name: 何翌闻
   english_name: Yiwen He
   role: Undergraduate in Software Engineering
@@ -31,9 +32,11 @@ I'm currently interested in **Multimodal Intelligence, World Models, and Agentic
   <p class="education-date">Sep. 2024 – Present</p>
 </div>
 
+{% if page.profile.show_collaborations %}
 ## Research Collaborations
 
 {% include blog/collaborations.html %}
+{% endif %}
 
 ## Publications
 

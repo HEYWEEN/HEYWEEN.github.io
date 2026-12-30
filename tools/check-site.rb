@@ -102,7 +102,12 @@ papers.each do |paper|
   abort "Missing figure link: #{image}" unless entry.at_css(%(a[href="#{base}#{image}"] img))
   abort "Missing full-size figure: #{image}" unless site.join(image.delete_prefix('/')).file?
 end
-collaborations = YAML.safe_load_file(source.join('_data/collaborations.yml'))
+if profile['show_collaborations']
+  collaborations = YAML.safe_load_file(source.join('_data/collaborations.yml'))
+else
+  abort 'Hidden collaborations still rendered' if about.at_css('#research-collaborations, .collaborations, .collaboration-entry, a[href="#research-collaborations"]')
+  collaborations = []
+end
 collaborations.each do |item|
   id = "collaboration-#{item.fetch('id')}"
   entry = about.at_css("##{id}")&.ancestors('article')&.first
