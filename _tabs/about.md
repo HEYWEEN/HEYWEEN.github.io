@@ -46,4 +46,5 @@ I'm currently interested in **Multimodal Intelligence, World Models, and Agentic
 
 <ul class="about-honors" lang="en">
   <li><span class="honor-year">2026</span><div><strong>National Scholarship</strong>, Ministry of Education of China</div></li>
+  <li><span class="honor-year">2026</span><div><strong>Outstanding Student</strong>, Nanjing University</div></li>
 </ul>

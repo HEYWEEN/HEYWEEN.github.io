@@ -4,7 +4,7 @@
 
 网站使用亮色。主导航为首页、关于、文章。骰子按钮在点击时读取由文章索引生成的 `/assets/data/paths.json`，随机选择一篇其他文章，读取失败则进入文章页。首页依次为落日封面、个人介绍和全部分类。头像衔接封面波浪与个人介绍。封面右下的风景按钮可以隐藏页面内容，点击画面或按 Escape 返回。页脚保留站点名和版权，支持回到顶部。
 
-关于页的双栏结构参考 [Jinshan Liu 的学术主页](https://shanhe321.github.io/)。左侧为个人信息、联系链接和分节导航，窗口高度超过 800px 时随滚动固定。Google Scholar 由 `profile.scholar` 配置后显示。右侧依次为 Biography、Education、Publications、Honors。Biography 保留用户指定的多模态智能、世界模型与 Agentic AI 兴趣句。960px 及以下改为个人信息在上、正文在下，740px 及以下论文改为上下排列。资料与正文由 `_tabs/about.md` 维护，首页也复用其中的姓名和联系方式。调整章节标题时同步检查 `_layouts/about.html` 中的锚点。Education 展示南京大学官方校徽。Honors 使用英文 `2026 National Scholarship, Ministry of Education of China`。正文为衬线字体，桌面 18px、手机 17px，论文作者 15px、简介 16px。
+关于页的双栏结构参考 [Jinshan Liu 的学术主页](https://shanhe321.github.io/)。左侧为个人信息、联系链接和分节导航，窗口高度超过 800px 时随滚动固定。Google Scholar 由 `profile.scholar` 配置后显示。右侧依次为 Biography、Education、Publications、Honors。Biography 保留用户指定的多模态智能、世界模型与 Agentic AI 兴趣句。960px 及以下改为个人信息在上、正文在下，740px 及以下论文改为上下排列。资料与正文由 `_tabs/about.md` 维护，首页也复用其中的姓名和联系方式。调整章节标题时同步检查 `_layouts/about.html` 中的锚点。Education 展示南京大学官方校徽。Honors 使用英文 `2026 National Scholarship, Ministry of Education of China` 和 `2026 Outstanding Student, Nanjing University`。正文为衬线字体，桌面 18px、手机 17px，论文作者 15px、简介 16px。
 
 全部文章仍由 `_posts/` 的真实 Markdown 渲染，默认永久链接继续使用 `/posts/:title/`。正文通过 Chirpy 的 `refactor-content.html` 处理表格、图片、代码和标题锚点，页面外壳及交互独立维护，不加载旧主题的界面脚本。代码高亮、行号、复制，MathJax 的 physics 与自定义宏，以及原 Giscus Discussions 配置均保留。
 
